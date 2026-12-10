@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# data pesanan dan data pembeli, tidak ikut ke GitHub
+Order.all.*
+data_bersih.csv
+penerima_voucher.csv
